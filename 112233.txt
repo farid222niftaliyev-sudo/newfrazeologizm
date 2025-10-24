@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Frazeologizm</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f6f6f6;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 20px 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #0078ff;
+            text-align: center;
+        }
+        .entry {
+            margin-top: 20px;
+            padding: 15px;
+            border-bottom: 1px solid #ddd;
+        }
+        .term {
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+        .definition {
+            margin-top: 5px;
+        }
+        .example {
+            margin-top: 5px;
+            font-style: italic;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Словарь фразеологизмов</h1>
+
+        <div class="entry">
+            <div class="term">Моё новое выражение</div>
+            <div class="definition">Значение: полное счастье от неожиданного события.</div>
+            <div class="example">Пример: Когда я выиграл билет на концерт, я испытал "моё новое выражение".</div>
+        </div>
+
+        <div class="entry">
+            <div class="term">Другой пример</div>
+            <div class="definition">Значение: что-то, что можно использовать для теста.</div>
+            <div class="example">Пример: Он применил другой пример на практике.</div>
+        </div>
+
+    </div>
+</body>
+</html>
